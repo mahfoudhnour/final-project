@@ -1,3 +1,4 @@
+
 apiVersion: tekton.dev/v1
 kind: Task
 metadata:
@@ -19,7 +20,7 @@ metadata:
 spec:
   steps:
     - name: run-tests
-      image: python:3.10
+      image: python:3.9
       script: |
         #!/bin/sh
         pip install nose
